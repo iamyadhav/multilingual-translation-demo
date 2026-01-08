@@ -1,0 +1,6 @@
+gradio==4.44.0
+transformers==4.45.1
+torch
+accelerate
+indic-nlp-library==0.1.5
+sentencepiece==0.2.0
